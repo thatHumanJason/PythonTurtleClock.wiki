@@ -9,4 +9,4 @@ Welcome to the PythonTurtleClock wiki!
 ---
 **Description of PythonTurtle Clock:**
 
-PythonTurtleClock is a module that draws an analog clock using the Turtle Python module. PythonTurtleClock has several customization options, read the Wiki to learn more. 
+PythonTurtleClock is a module that draws an analog clock using the Turtle Python module. PythonTurtleClock has several customization options, read this Wiki to learn more. 
